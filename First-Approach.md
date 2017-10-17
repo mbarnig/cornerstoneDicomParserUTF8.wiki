@@ -5,9 +5,9 @@ For the RadioLogic project started two years ago, I needed a DICOM parser suppor
 
 RadioLogic is a teaching and assessment tool for radiologists, work in progress. It's a webapp optimized for use on iPAD's.
 
-In a first step I succesfully patched [Chris Hafey](https://github.com/chafey)'s distribution file [dicomParser.js](https://github.com/chafey/dicomParser/blob/master/dist/dicomParser.js) to parse the RadioLogic teaching files. I now took time to modify the source files, document the changes and build new distribution files.
+In a first step I succesfully patched [Chris Hafey](https://github.com/chafey)'s distribution file [dicomParser.js](https://github.com/chafey/dicomParser/blob/master/dist/dicomParser.js) to parse the RadioLogic teaching files. 
 
-For different reasons I prefer to present the results in my own way, instead of using a standard GitHub fork.
+In a second step I took time to modify the source files, document the changes and build new distribution files. This solution is however only temporary and will be replaced by a new "state-of-art" decoding module supporting not only UTF8, but also other character set encodings.
 
 ### Demos
 The following screenshots show the parsing of a RadioLogic test DICOM file, encoded with the specificCharacterSet ISO_IR 192. The term "Nobody" is encoded in different languages (chinese, japanese, arabic, ...) to specify the names of various performers (physician, operator, evaluator, ...). The WiKi page [Translation](https://github.com/mbarnig/cornerstoneDicomParserUTF8/wiki/Translations) shows the related graphic characters used in the different languages.
@@ -51,4 +51,3 @@ The private RadioLogic tags with group number 4321 are added to the dictionary.
 To build the enhanced dicomParser with UTF8 support, clone or download the [master version](https://github.com/chafey/dicomParser.git) from Chris Hafey's GitHub repository, replace the two source files *byteArrayParser.js* and *dataSet.js* with the modified files, saved in the present **scr folder**, and rebuild the project.
 
 Ready-to-use renamed distribution files are saved in the present **dist folder**. The demo *parseDicomUTF8.html* and the modified *index.html* file of the dumpDicomWithDataDictionary demo are available in the **example folder**, together with the modified *dataDictionary.js* file.
-
