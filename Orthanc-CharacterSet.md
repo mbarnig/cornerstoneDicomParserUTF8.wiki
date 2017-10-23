@@ -15,3 +15,5 @@ The Orthanc Server supports the following encodings:
 * Thai - [Thai alphabet](https://en.wikipedia.org/wiki/Thai_alphabet)
 * Japanese - 
 * Chinese - 
+
+[ISO/IEC 8859](https://en.wikipedia.org/wiki/ISO/IEC_8859) is a joint ISO and IEC series of standards for 8-bit character encodings.
